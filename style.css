@@ -1,0 +1,406 @@
+@font-face {
+    font-family: 'mycustomfont';
+    src: url(./assets/VictorMono-VariableFont_wght.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    background-color: #FAF5EE;
+    height: 100vh;
+    width: 100wh;
+    font-family: mycustomfont;
+}
+
+header {
+    height: 100px;
+    width: 100%;
+    background-color: linear-gradient(#FCF4EE, #FCF4EE);
+    border-bottom: 2px solid #fce8d9;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.left-header {
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    height: 100%;
+    width: 70%;
+}
+
+.logo {
+    background-color: transparent;
+}
+
+.logo-name {
+    font-family: mycustomfont;
+    font-size: 30px;
+    color: black;
+    font-weight: bolder;
+}
+
+.logo-dot {
+    font-family: mycustomfont;
+    font-size: 30px;
+    color: orange;
+}
+
+.nav {
+    height: 100px;
+    width: 100%;
+    background-color: transparent;
+    gap: 20px;
+    display: flex;
+    align-items: center;
+
+}
+
+a {
+
+    font-family: mycustomfont;
+    font-size: 15px;
+    text-decoration: none;
+    color: #5E5C58;
+    font-weight: bold;
+
+
+}
+
+.right-header {
+    background-color: transparent;
+    width: 200px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icons {
+    display: flex;
+    background-color: transparent;
+    height: 100%;
+    width: 100%;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+    font-size: 20px;
+
+    color: #5E5C58;
+}
+
+
+.hero-section {
+    display: flex;
+    height: auto;
+    width: 100%;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 10px;
+
+}
+
+.left-hero {
+    width: 30%;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.mid-hero {
+    width: 60%;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.right-hero {
+    width: 30%;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 10px;
+
+}
+
+
+.big-image-hero {
+    background-color: transparent;
+    height: auto;
+    width: auto;
+}
+
+.big-image-hero img {
+    height: 800px;
+    width: 800px;
+
+}
+
+.quality-hero-message {
+    display: flex;
+    gap: 20px;
+}
+
+.quality-hero-message-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+
+}
+
+.left-hero-upper-part {
+    height: 40%;
+    width: 100%;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    margin: 20px;
+
+}
+
+
+
+.left-hero-upper-part .new {
+    font-size: 20px;
+    font-weight: 900;
+    color: #E36006;
+
+}
+
+.left-hero-upper-part .title {
+    font-size: 35px;
+    font-weight: 900;
+}
+
+.left-hero-upper-part .price {
+    font-size: 25px;
+    font-weight: 900;
+}
+
+
+
+.left-hero-lower-part {
+    height: 60%;
+    width: 100%;
+    background-color: transparent;
+    margin-top: 10px;
+    border-top: 1px solid grey;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+
+}
+
+.description {
+    height: 60%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: transparent;
+    align-items: flex-start;
+    justify-content: center;
+    border-bottom: 1px solid grey;
+
+}
+
+.read-more {
+    color: black;
+}
+
+.read-more .read-more-icon {
+    color: orange;
+}
+
+.description .description-para {
+    color: grey;
+}
+
+.left-hero-buttons {
+    height: 40%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+
+    background-color: transparent;
+
+}
+
+.left-hero-button {
+    background-color: transparent;
+    height: 100%;
+    width: 100%;
+    display: flex;
+
+    align-items: flex-start;
+    border-bottom: 1px solid grey;
+    padding-top: 10px;
+}
+
+/* right-side-hero-section */
+
+.right-hero .size {
+    height: 20%;
+    width: 100%;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid rgb(185, 181, 181);
+    gap: 20px;
+
+}
+
+.right-hero .color {
+    height: 60%;
+    width: 100%;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.right-hero .color .color-cards {
+    height: 80%;
+    width: 100%;
+    background-color: transparent;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    /* 2 equal columns */
+    grid-template-rows: 1fr 1fr;
+    /* 2 equal rows */
+    gap: 0;
+    /* No space between cells */
+    align-items: center;
+    justify-items: center;
+    padding: 40px;
+    padding: 40px;
+
+
+
+}
+
+.right-hero .color .color-card {
+    height: 80%;
+    width: 80%;
+    padding: 5px;
+    background-color: rgb(223, 223, 223);
+    border-radius: 16px;
+}
+
+.right-hero .color .active-color-card {
+    border: 1px solid orange;
+    background-color: white;
+}
+
+.right-hero .color .color-cards img {
+    height: 100%;
+    width: 100%;
+}
+
+.right-hero .bag {
+    height: 20%;
+    width: 100%;
+    background-color: transparent;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+}
+
+.size .title {
+    width: 100%;
+    height: 30%;
+    background-color: transparent;
+    text-align: center;
+}
+
+.size .size-cards {
+    width: 100%;
+    height: 30%;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+
+}
+
+.size .size-cards .size-card {
+    height: 100%;
+    width: 50px;
+
+    border: 1px solid rgb(236, 234, 234);
+    border-radius: 10px;
+    background-color: #F5EDE6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.size .size-cards .active-size-card {
+    background-color: orange;
+}
+
+.size .size-guide-button {
+    width: 100%;
+    height: 30%;
+    background-color: transparent;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bag .wishlist {
+    height: 50px;
+    width: 300px;
+    border: 1px solid orange;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+}
+
+.bag .add-to-bag {
+    height: 50px;
+    width: 300px;
+    border: 1px solid orange;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    background-color: orange;
+}
